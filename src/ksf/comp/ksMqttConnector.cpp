@@ -125,8 +125,8 @@ namespace ksf::comps
 
 		if (handlesDeviceMessage && ksf::starts_with(topicStr, prefix))
 		{
-			topicStr = topicStr.substr(prefix.length());
-			onDeviceMessage->broadcast(topicStr, payloadStr);
+			const auto deviceTopic{topicStr.substr(prefix.length())};
+			onDeviceMessage->broadcast(deviceTopic, payloadStr);
 		}
 		
 		if (handlesAnyMessage)

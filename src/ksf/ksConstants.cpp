@@ -126,7 +126,7 @@ namespace ksf
 #if defined(ESP8266)
 		success &= !ESP.eraseConfig();
 #elif defined(ESP32)
-		success &= nvs_flash_erase() != ESP_OK;
+		success &= nvs_flash_erase() == ESP_OK;
 #endif
 
 		return success;
