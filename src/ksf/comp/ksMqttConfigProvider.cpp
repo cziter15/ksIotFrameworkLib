@@ -50,7 +50,7 @@ namespace ksf::comps
 				Port is converted to int, fingerprint is mapped to a vector of bytes.
 			*/
 			auto savedBroker{config_file.getParam(BROKER_TEXT_PGM)};
-			const auto& port{config_file.getParam(PORT_TEXT_PGM, DEFPORT_AS_TEXT_PGM)};
+			const auto port{config_file.getParam(PORT_TEXT_PGM, DEFPORT_AS_TEXT_PGM)};
 			const auto& fingerprint{config_file.getParam(FINGERPRINT_TEXT_PGM)};
 			
 			/* These parameters are copied here. Later they are moved directly to the fields of the connector. */

@@ -92,12 +92,12 @@ namespace ksf::misc
 				pos = domain.size();
 
 			/* Check label length. */
-			auto labelLength{static_cast<uint8_t>(pos - start)};
+			const auto labelLength{pos - start};
 			if (labelLength == 0 || labelLength > 63)
 				return;
 
 			/* Write label length and label */
-			udp->write(labelLength);
+			udp->write(static_cast<uint8_t>(labelLength));
 			udp->write(reinterpret_cast<const uint8_t*>(domain.data() + start), labelLength);
 
 			if (pos == domain.size())
