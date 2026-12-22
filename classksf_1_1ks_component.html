@@ -89,7 +89,6 @@ $(function(){ initResizable(false); });
 <div id="doc-content">
 <div class="header">
   <div class="summary">
-<a href="#pub-types">Public Types</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="#pro-attribs">Protected Attributes</a> &#124;
@@ -123,20 +122,14 @@ $(function(){ initResizable(false); });
   </map>
 </div></div>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
-Public Types</h2></td></tr>
-<tr class="memitem:aedff8ded91f757b6ca1107a82cdf84f4" id="r_aedff8ded91f757b6ca1107a82cdf84f4"><td class="memItemLeft" align="right" valign="top"><a id="aedff8ded91f757b6ca1107a82cdf84f4" name="aedff8ded91f757b6ca1107a82cdf84f4"></a>
-using&#160;</td><td class="memItemRight" valign="bottom"><b>KsfRttiDeclaredType</b> = <a class="el" href="classksf_1_1ks_component.html">ksComponent</a></td></tr>
-<tr class="separator:aedff8ded91f757b6ca1107a82cdf84f4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a1ffd50b6c8f697c2ea3615bf7302946f" id="r_a1ffd50b6c8f697c2ea3615bf7302946f"><td class="memItemLeft" align="right" valign="top">virtual std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1ffd50b6c8f697c2ea3615bf7302946f">getInstanceType</a> () const override</td></tr>
-<tr class="memdesc:a1ffd50b6c8f697c2ea3615bf7302946f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieves type ID of the object.  <br /></td></tr>
-<tr class="separator:a1ffd50b6c8f697c2ea3615bf7302946f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab32fa5a7eda5fa95e28524befbabe7a7" id="r_ab32fa5a7eda5fa95e28524befbabe7a7"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab32fa5a7eda5fa95e28524befbabe7a7">isA</a> (const std::size_t id) const override</td></tr>
-<tr class="memdesc:ab32fa5a7eda5fa95e28524befbabe7a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether object is of given type.  <br /></td></tr>
-<tr class="separator:ab32fa5a7eda5fa95e28524befbabe7a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a468ed4e402000780e4123ed355c242d8" id="r_a468ed4e402000780e4123ed355c242d8"><td class="memItemLeft" align="right" valign="top">virtual std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a468ed4e402000780e4123ed355c242d8">getInstanceType</a> () const</td></tr>
+<tr class="memdesc:a468ed4e402000780e4123ed355c242d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retrieves type ID of the object.  <br /></td></tr>
+<tr class="separator:a468ed4e402000780e4123ed355c242d8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a21b807fa08051e1dbada776449485379" id="r_a21b807fa08051e1dbada776449485379"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a21b807fa08051e1dbada776449485379">isA</a> (const std::size_t id) const</td></tr>
+<tr class="memdesc:a21b807fa08051e1dbada776449485379"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether object is of given type.  <br /></td></tr>
+<tr class="separator:a21b807fa08051e1dbada776449485379"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a684f870e77ac3795b3cf789a8a81cdde" id="r_a684f870e77ac3795b3cf789a8a81cdde"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a684f870e77ac3795b3cf789a8a81cdde">init</a> (<a class="el" href="classksf_1_1ks_application.html">ksApplication</a> *app)</td></tr>
 <tr class="memdesc:a684f870e77ac3795b3cf789a8a81cdde"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes component.  <br /></td></tr>
 <tr class="separator:a684f870e77ac3795b3cf789a8a81cdde"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -183,8 +176,8 @@ class&#160;</td><td class="memItemRight" valign="bottom"><b>ksApplication</b></t
 <div class="textblock"><p>Base component class. </p>
 <p>A component is a part of the application that can be configured and managed by the application. As it uses <a class="el" href="classksf_1_1ks_rtti.html" title="Implements RTTI (run-time type information) for objects.">ksRtti</a>, it must include KSF_RTTI_DECLARATIONS for proper initialization. </p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
-<a id="a1ffd50b6c8f697c2ea3615bf7302946f" name="a1ffd50b6c8f697c2ea3615bf7302946f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1ffd50b6c8f697c2ea3615bf7302946f">&#9670;&#160;</a></span>getInstanceType()</h2>
+<a id="a468ed4e402000780e4123ed355c242d8" name="a468ed4e402000780e4123ed355c242d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a468ed4e402000780e4123ed355c242d8">&#9670;&#160;</a></span>getInstanceType()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -201,7 +194,7 @@ class&#160;</td><td class="memItemRight" valign="bottom"><b>ksApplication</b></t
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -211,7 +204,9 @@ class&#160;</td><td class="memItemRight" valign="bottom"><b>ksApplication</b></t
 
 <p>Implements <a class="el" href="classksf_1_1ks_rtti.html#a5c4287448f2c388429e744c323a221df">ksf::ksRtti</a>.</p>
 
-<p>Reimplemented in <a class="el" href="classksf_1_1comps_1_1ks_config_provider.html#a5450253a003b1ca95f57f7fcea170105">ksf::comps::ksConfigProvider</a>, <a class="el" href="classksf_1_1comps_1_1ks_device_portal.html#a5cd0954c20d8cc5eba83e19608d3df1a">ksf::comps::ksDevicePortal</a>, <a class="el" href="classksf_1_1comps_1_1ks_dev_stat_mqtt_reporter.html#ab8ba8012b1c5eb3ae22febf1847a855b">ksf::comps::ksDevStatMqttReporter</a>, <a class="el" href="classksf_1_1comps_1_1ks_led.html#ae0333a714db31e88e89ee64929d98e1d">ksf::comps::ksLed</a>, <a class="el" href="classksf_1_1comps_1_1ks_mqtt_config_provider.html#a6ebf905c14ec18d21b088c9ed170f553">ksf::comps::ksMqttConfigProvider</a>, <a class="el" href="classksf_1_1comps_1_1ks_mqtt_connector.html#a52a01747154b74a9de45eee8464a3f89">ksf::comps::ksMqttConnector</a>, <a class="el" href="classksf_1_1comps_1_1ks_reset_button.html#a8e10450efe920376830101c71eab1034">ksf::comps::ksResetButton</a>, <a class="el" href="classksf_1_1comps_1_1ks_wifi_configurator.html#aa82b81598d6c6fbac1c7686378818c87">ksf::comps::ksWifiConfigurator</a>, and <a class="el" href="classksf_1_1comps_1_1ks_wifi_connector.html#ac669a8a5c68df00576b3f08addc4c07b">ksf::comps::ksWifiConnector</a>.</p>
+<p>Reimplemented in <a class="el" href="classksf_1_1comps_1_1ks_config_provider.html#a5980ed831e13c25ca1203ffe860874a0">ksf::comps::ksConfigProvider</a>, <a class="el" href="classksf_1_1comps_1_1ks_device_portal.html#a3cae2ce4fc5fbe9b08979fcb2a71c587">ksf::comps::ksDevicePortal</a>, <a class="el" href="classksf_1_1comps_1_1ks_dev_stat_mqtt_reporter.html#a6d2055dc4463032b8dc5d49fee8193ec">ksf::comps::ksDevStatMqttReporter</a>, <a class="el" href="classksf_1_1comps_1_1ks_led.html#ad3fddb032fe8ee4e8fb21c5ccda4351a">ksf::comps::ksLed</a>, <a class="el" href="classksf_1_1comps_1_1ks_mqtt_config_provider.html#a8706a68659d637c14124806b8816e14f">ksf::comps::ksMqttConfigProvider</a>, <a class="el" href="classksf_1_1comps_1_1ks_mqtt_connector.html#a12149c3ecf1b3c5ac7d617aef59fe779">ksf::comps::ksMqttConnector</a>, <a class="el" href="classksf_1_1comps_1_1ks_reset_button.html#a5dc5cca27801b0e723ee11fd02cb14de">ksf::comps::ksResetButton</a>, <a class="el" href="classksf_1_1comps_1_1ks_wifi_configurator.html#a4677f9d762a75b1371ae1cf59acae772">ksf::comps::ksWifiConfigurator</a>, and <a class="el" href="classksf_1_1comps_1_1ks_wifi_connector.html#abb0d96ef12055bd923061c955f6a0366">ksf::comps::ksWifiConnector</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="classksf_1_1ks_application.html#ac418c7eb9b021d7b52e20cf7e870bc91">ksf::ksApplication::addComponent()</a>, <a class="el" href="classksf_1_1ks_application.html#a944269df1630cce9506ee228c12e1ebb">ksf::ksApplication::findComponent()</a>, and <a class="el" href="classksf_1_1ks_application.html#aa37ddabda1c13f2e1ab3e94babcfcc43">ksf::ksApplication::findComponents()</a>.</p>
 
 </div>
 </div>
@@ -253,8 +248,8 @@ class&#160;</td><td class="memItemRight" valign="bottom"><b>ksApplication</b></t
 
 </div>
 </div>
-<a id="ab32fa5a7eda5fa95e28524befbabe7a7" name="ab32fa5a7eda5fa95e28524befbabe7a7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab32fa5a7eda5fa95e28524befbabe7a7">&#9670;&#160;</a></span>isA()</h2>
+<a id="a21b807fa08051e1dbada776449485379" name="a21b807fa08051e1dbada776449485379"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a21b807fa08051e1dbada776449485379">&#9670;&#160;</a></span>isA()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -271,7 +266,7 @@ class&#160;</td><td class="memItemRight" valign="bottom"><b>ksApplication</b></t
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -287,7 +282,7 @@ class&#160;</td><td class="memItemRight" valign="bottom"><b>ksApplication</b></t
 
 <p>Reimplemented from <a class="el" href="classksf_1_1ks_rtti.html#a52bfcf077c1a2ec004cf2841e6f89244">ksf::ksRtti</a>.</p>
 
-<p>Reimplemented in <a class="el" href="classksf_1_1comps_1_1ks_config_provider.html#ab6700b546e68f355a4c71e8713abf2d5">ksf::comps::ksConfigProvider</a>, <a class="el" href="classksf_1_1comps_1_1ks_device_portal.html#a3192fcd29b78af1caaba18d5131069ab">ksf::comps::ksDevicePortal</a>, <a class="el" href="classksf_1_1comps_1_1ks_dev_stat_mqtt_reporter.html#af44f7c5be73ac4a6e0dcfc1cf195ea6a">ksf::comps::ksDevStatMqttReporter</a>, <a class="el" href="classksf_1_1comps_1_1ks_led.html#a14c2ddaf094fc08575a7edc8177f3c70">ksf::comps::ksLed</a>, <a class="el" href="classksf_1_1comps_1_1ks_mqtt_config_provider.html#af4b89099ba906f252fb5b7d3e54c691b">ksf::comps::ksMqttConfigProvider</a>, <a class="el" href="classksf_1_1comps_1_1ks_mqtt_connector.html#a30a21af57c10d1f43332a9e4a3f3fc8c">ksf::comps::ksMqttConnector</a>, <a class="el" href="classksf_1_1comps_1_1ks_reset_button.html#a06e227d7aeacc5b6a591f5bb10130179">ksf::comps::ksResetButton</a>, <a class="el" href="classksf_1_1comps_1_1ks_wifi_configurator.html#ad793a4871a7a5717e62970c2ea106d8d">ksf::comps::ksWifiConfigurator</a>, and <a class="el" href="classksf_1_1comps_1_1ks_wifi_connector.html#afa466a8246b8d250de2e68e7694d2a4d">ksf::comps::ksWifiConnector</a>.</p>
+<p>Reimplemented in <a class="el" href="classksf_1_1comps_1_1ks_config_provider.html#a33de8a828c7f876cdf9a43135511657b">ksf::comps::ksConfigProvider</a>, <a class="el" href="classksf_1_1comps_1_1ks_device_portal.html#a2256f5166ece72d25fffb83292d17e4d">ksf::comps::ksDevicePortal</a>, <a class="el" href="classksf_1_1comps_1_1ks_dev_stat_mqtt_reporter.html#aa6c93f7dab79feaed63af780882a53fc">ksf::comps::ksDevStatMqttReporter</a>, <a class="el" href="classksf_1_1comps_1_1ks_led.html#a2b2d30c143dd36c7f3c682e01c5417ee">ksf::comps::ksLed</a>, <a class="el" href="classksf_1_1comps_1_1ks_mqtt_config_provider.html#a708c4427f57d233fe3951f9718e6ad0f">ksf::comps::ksMqttConfigProvider</a>, <a class="el" href="classksf_1_1comps_1_1ks_mqtt_connector.html#a3a66432b7e14ce14d34f55153f8070c5">ksf::comps::ksMqttConnector</a>, <a class="el" href="classksf_1_1comps_1_1ks_reset_button.html#a3aa67c6ce32314bd5a33b01695fbc66d">ksf::comps::ksResetButton</a>, <a class="el" href="classksf_1_1comps_1_1ks_wifi_configurator.html#a30e0cd467c391628f046d25027fa101b">ksf::comps::ksWifiConfigurator</a>, and <a class="el" href="classksf_1_1comps_1_1ks_wifi_connector.html#ab91bb1db440a6adf8b98ea15b854b5d2">ksf::comps::ksWifiConnector</a>.</p>
 
 </div>
 </div>
