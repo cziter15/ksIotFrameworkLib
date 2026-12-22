@@ -11,7 +11,6 @@
 #pragma once
 
 #include <cstddef>
-#include <type_traits>
 
 namespace ksf
 {
@@ -55,9 +54,6 @@ namespace ksf
 			template <typename TType>
 			TType* as() 
 			{
-				static_assert(std::is_same_v<typename TType::KsfRttiDeclaredType, TType>,
-					"Target type must declare its own RTTI");
-
 				if (isA(TType::getClassType()))
 					return static_cast<TType*>(this);
 
@@ -72,9 +68,6 @@ namespace ksf
 			template <typename TType>
 			const TType* as() const
 			{
-				static_assert(std::is_same_v<typename TType::KsfRttiDeclaredType, TType>,
-					"Target type must declare its own RTTI");
-
 				if (isA(TType::getClassType()))
 					return static_cast<const TType*>(this);
 
@@ -84,8 +77,7 @@ namespace ksf
 
 	#define KSF_RTTI_DECLARATIONS(_Type, _ParentType)								\
 		public:																		\
-			using KsfRttiDeclaredType = _Type;										\
-			virtual std::size_t getInstanceType() const override					\
+			virtual std::size_t getInstanceType() const						\
 			{																		\
 				return _Type::getClassType(); 										\
 			}																		\
@@ -93,7 +85,7 @@ namespace ksf
 			{																		\
 				static int d{0}; return (std::size_t)&d; 							\
 			}																		\
-			virtual bool isA(const std::size_t id) const override					\
+			virtual bool isA(const std::size_t id) const							\
 			{																		\
 				if (id == getClassType())											\
 					return true;													\

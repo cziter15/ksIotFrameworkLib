@@ -189,7 +189,7 @@ namespace ksf
 	bool from_chars(const _In& input, _Out& out)
 	{
 		const auto& result{std::from_chars(input.data(), input.data() + input.size(), out)};
-		return result.ec == std::errc{} && result.ptr == input.data() + input.size();
+		return result.ec == std::errc();
 	}
 
 	/*!

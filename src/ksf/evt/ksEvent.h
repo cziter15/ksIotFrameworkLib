@@ -9,7 +9,7 @@
 
 #pragma once
 
-#include <list>
+#include <vector>
 #include <algorithm>
 #include <memory>
 #include <functional>
@@ -35,15 +35,7 @@ namespace ksf::evt
 	class ksEvent : public evt::ksEventInterface
 	{
 		protected:
-			struct Callback
-			{
-				std::size_t uid;
-				std::function<void(Params...)> function;
-				bool active{true};
-			};
-
-			mutable std::list<Callback> callbacks;
-			mutable std::size_t dispatchDepth{0};										//!< Active dispatch depth.
+			std::vector<std::pair<std::size_t, std::function<void(Params...)>>> callbacks;	//!< List of bond callbacks.
 			std::size_t lastCallbackUID{0};													//!< Last unique callback ID for this event (used as counter).
 
 		public:
@@ -53,8 +45,7 @@ namespace ksf::evt
 			*/
 			bool isBound() const
 			{
-				return std::any_of(callbacks.begin(), callbacks.end(),
-					[](const auto& cb) { return cb.active; });
+				return !callbacks.empty();
 			}
 
 			/*!
@@ -66,7 +57,7 @@ namespace ksf::evt
 			{
 				++lastCallbackUID;
 				outHandle = std::make_unique<ksf::evt::ksEventHandle>(weak_from_this(), lastCallbackUID);
-				callbacks.push_back({lastCallbackUID, std::move(function), true});
+				callbacks.emplace_back(lastCallbackUID, std::move(function));
 			}
 
 			/*!
@@ -79,17 +70,12 @@ namespace ksf::evt
 			*/
 			void unbind(std::size_t callbackUID) override
 			{
-				for (auto it{callbacks.begin()}; it != callbacks.end(); ++it)
-				{
-					if (it->uid != callbackUID)
-						continue;
+				auto predicate = [callbackUID](const auto& cb) {
+					auto& [uid, function] = cb;
+					return uid == callbackUID; 
+				};
 
-					if (dispatchDepth)
-						it->active = false;
-					else
-						callbacks.erase(it);
-					return;
-				}
+				callbacks.erase(std::remove_if(callbacks.begin(), callbacks.end(), predicate), callbacks.end());
 			}
 
 			/*!
@@ -98,33 +84,8 @@ namespace ksf::evt
 			*/
 			void broadcast(Params... params) const
 			{
-				/* Keep the event alive if a callback releases its last external owner. */
-				const auto keepAlive{this->weak_from_this().lock()};
-
-				/* Clean up deferred unbinds when the outermost broadcast exits. */
-				struct DispatchGuard
-				{
-					const ksEvent& event;
-
-					~DispatchGuard()
-					{
-						if (--event.dispatchDepth == 0)
-							event.callbacks.remove_if([](const auto& cb) { return !cb.active; });
-					}
-				};
-
-				++dispatchDepth;
-				DispatchGuard guard{*this};
-
-				/* New registrations are visible to the next dispatch, not this one. */
-				auto remaining{callbacks.size()};
-				for (auto it{callbacks.begin()};
-					remaining != 0 && it != callbacks.end();
-					++it, --remaining)
-				{
-					if (it->active)
-						it->function(params...);
-				}
+				for (const auto& [uid, function] : callbacks)
+					function(params...);
 			}
 	};
 }
