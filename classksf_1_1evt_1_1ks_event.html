@@ -89,6 +89,7 @@ $(function(){ initResizable(false); });
 <div id="doc-content">
 <div class="header">
   <div class="summary">
+<a href="#nested-classes">Classes</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pro-attribs">Protected Attributes</a> &#124;
 <a href="classksf_1_1evt_1_1ks_event-members.html">List of all members</a>  </div>
@@ -112,6 +113,11 @@ $(function(){ initResizable(false); });
   </map>
 </div></div>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structksf_1_1evt_1_1ks_event_1_1_callback.html">Callback</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:ab85a2d7e4b758a99bae5f2696668ddf0" id="r_ab85a2d7e4b758a99bae5f2696668ddf0"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab85a2d7e4b758a99bae5f2696668ddf0">isBound</a> () const</td></tr>
@@ -130,10 +136,13 @@ Public Member Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
 Protected Attributes</h2></td></tr>
-<tr class="memitem:a17a698a1e1f7be8ac6213e6e145850e5" id="r_a17a698a1e1f7be8ac6213e6e145850e5"><td class="memItemLeft" align="right" valign="top"><a id="a17a698a1e1f7be8ac6213e6e145850e5" name="a17a698a1e1f7be8ac6213e6e145850e5"></a>
-std::vector&lt; std::pair&lt; std::size_t, std::function&lt; void(Params...)&gt; &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>callbacks</b></td></tr>
-<tr class="memdesc:a17a698a1e1f7be8ac6213e6e145850e5"><td class="mdescLeft">&#160;</td><td class="mdescRight">List of bond callbacks. <br /></td></tr>
-<tr class="separator:a17a698a1e1f7be8ac6213e6e145850e5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab19c7c0345af6533dae64ff9e546cbb9" id="r_ab19c7c0345af6533dae64ff9e546cbb9"><td class="memItemLeft" align="right" valign="top"><a id="ab19c7c0345af6533dae64ff9e546cbb9" name="ab19c7c0345af6533dae64ff9e546cbb9"></a>
+std::list&lt; <a class="el" href="structksf_1_1evt_1_1ks_event_1_1_callback.html">Callback</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>callbacks</b></td></tr>
+<tr class="separator:ab19c7c0345af6533dae64ff9e546cbb9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3c8fd21e6f98597c85360dc3b31d8463" id="r_a3c8fd21e6f98597c85360dc3b31d8463"><td class="memItemLeft" align="right" valign="top"><a id="a3c8fd21e6f98597c85360dc3b31d8463" name="a3c8fd21e6f98597c85360dc3b31d8463"></a>
+std::size_t&#160;</td><td class="memItemRight" valign="bottom"><b>dispatchDepth</b> {0}</td></tr>
+<tr class="memdesc:a3c8fd21e6f98597c85360dc3b31d8463"><td class="mdescLeft">&#160;</td><td class="mdescRight">Active dispatch depth. <br /></td></tr>
+<tr class="separator:a3c8fd21e6f98597c85360dc3b31d8463"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a69ba02fa7fdebec6e0d9219e9ec2da40" id="r_a69ba02fa7fdebec6e0d9219e9ec2da40"><td class="memItemLeft" align="right" valign="top"><a id="a69ba02fa7fdebec6e0d9219e9ec2da40" name="a69ba02fa7fdebec6e0d9219e9ec2da40"></a>
 std::size_t&#160;</td><td class="memItemRight" valign="bottom"><b>lastCallbackUID</b> {0}</td></tr>
 <tr class="memdesc:a69ba02fa7fdebec6e0d9219e9ec2da40"><td class="mdescLeft">&#160;</td><td class="mdescRight">Last unique callback ID for this event (used as counter). <br /></td></tr>
@@ -186,7 +195,7 @@ template&lt;typename... Params&gt; </div>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="#a17a698a1e1f7be8ac6213e6e145850e5">ksf::evt::ksEvent&lt; Params &gt;::callbacks</a>.</p>
+<p class="reference">References <a class="el" href="#a3c8fd21e6f98597c85360dc3b31d8463">ksf::evt::ksEvent&lt; Params &gt;::dispatchDepth</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="classksf_1_1comps_1_1ks_device_portal.html#a57dc47de541111f018411b5faa74cec2">ksf::comps::ksDevicePortal::handle_executeCommand()</a>, <a class="el" href="classksf_1_1comps_1_1ks_mqtt_connector.html#a728a903955e41f665a71722eaf16a492">ksf::comps::ksMqttConnector::loop()</a>, <a class="el" href="classksf_1_1comps_1_1ks_wifi_connector.html#a96a1495ed201956ba39b06a1b31af4ab">ksf::comps::ksWifiConnector::loop()</a>, <a class="el" href="classksf_1_1comps_1_1ks_mqtt_connector.html#ac9219e05b7ebd1c2614a36bb8155efe7">ksf::comps::ksMqttConnector::mqttConnectedInternal()</a>, <a class="el" href="classksf_1_1comps_1_1ks_mqtt_connector.html#af3130af3aa3b1591a42e42896bf62eb1">ksf::comps::ksMqttConnector::mqttMessageInternal()</a>, <a class="el" href="classksf_1_1comps_1_1ks_device_portal.html#a874a08f061b795a96dc4badf7415fd82">ksf::comps::ksDevicePortal::onRequest_otaChunk()</a>, and <a class="el" href="classksf_1_1comps_1_1ks_device_portal.html#a2febff831199e81498a8bbf8b91f0e4b">ksf::comps::ksDevicePortal::updateFinished()</a>.</p>
 
@@ -219,8 +228,6 @@ template&lt;typename... Params&gt; </div>
 
 <p>Returns whether any callback is bound to this event. </p>
 <dl class="section return"><dt>Returns</dt><dd>True if any callback is bound to this event. False otherwise. </dd></dl>
-
-<p class="reference">References <a class="el" href="#a17a698a1e1f7be8ac6213e6e145850e5">ksf::evt::ksEvent&lt; Params &gt;::callbacks</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="classksf_1_1comps_1_1ks_mqtt_connector.html#af3130af3aa3b1591a42e42896bf62eb1">ksf::comps::ksMqttConnector::mqttMessageInternal()</a>.</p>
 
@@ -264,7 +271,7 @@ template&lt;typename... Params&gt; </div>
   </dd>
 </dl>
 
-<p class="reference">References <a class="el" href="#a17a698a1e1f7be8ac6213e6e145850e5">ksf::evt::ksEvent&lt; Params &gt;::callbacks</a>, and <a class="el" href="#a69ba02fa7fdebec6e0d9219e9ec2da40">ksf::evt::ksEvent&lt; Params &gt;::lastCallbackUID</a>.</p>
+<p class="reference">References <a class="el" href="#a69ba02fa7fdebec6e0d9219e9ec2da40">ksf::evt::ksEvent&lt; Params &gt;::lastCallbackUID</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="classksf_1_1comps_1_1ks_dev_stat_mqtt_reporter.html#a762ce8b72ef72aa6142a318ad5752c7a">ksf::comps::ksDevStatMqttReporter::postInit()</a>.</p>
 
@@ -306,7 +313,7 @@ template&lt;typename... Params&gt; </div>
 
 <p>Implements <a class="el" href="classksf_1_1evt_1_1ks_event_interface.html#a9da6e0357176b359db6f5004f66caf7a">ksf::evt::ksEventInterface</a>.</p>
 
-<p class="reference">References <a class="el" href="#a17a698a1e1f7be8ac6213e6e145850e5">ksf::evt::ksEvent&lt; Params &gt;::callbacks</a>.</p>
+<p class="reference">References <a class="el" href="#a3c8fd21e6f98597c85360dc3b31d8463">ksf::evt::ksEvent&lt; Params &gt;::dispatchDepth</a>.</p>
 
 </div>
 </div>

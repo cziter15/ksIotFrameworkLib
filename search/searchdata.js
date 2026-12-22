@@ -1,7 +1,7 @@
 var indexSectionsWithContent =
 {
   0: "abcdefghiklmnoprstuvw~🌟🌱📏📑📚📜📟🔁🔅🔎🔡🔣🔥🚀🛠🧩",
-  1: "ik",
+  1: "cik",
   2: "abcefghiklmoprstu~",
   3: "abcdegilmnoprstuvw",
   4: "ckt"

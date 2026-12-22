@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['callbacks_0',['callbacks',['../classksf_1_1evt_1_1ks_event.html#a17a698a1e1f7be8ac6213e6e145850e5',1,'ksf::evt::ksEvent']]],
+  ['callback_0',['Callback',['../structksf_1_1evt_1_1ks_event_1_1_callback.html',1,'ksf::evt::ksEvent']]],
   ['callbackuid_1',['callbackUID',['../classksf_1_1evt_1_1ks_event_handle.html#a275a07831b53b56d77b3b579cb6f7117',1,'ksf::evt::ksEventHandle']]],
   ['cases_2',['🚀 Potential use cases',['../index.html#autotoc_md9',1,'']]],
   ['changes_3',['Breaking Changes',['../md__c_o_n_t_r_i_b_u_t_i_n_g.html#autotoc_md3',1,'']]],
