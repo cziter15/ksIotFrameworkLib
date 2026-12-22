@@ -101,6 +101,7 @@ namespace ksf::evt
 				/* Keep the event alive if a callback releases its last external owner. */
 				const auto keepAlive{this->weak_from_this().lock()};
 
+				/* Clean up deferred unbinds when the outermost broadcast exits. */
 				struct DispatchGuard
 				{
 					const ksEvent& event;
